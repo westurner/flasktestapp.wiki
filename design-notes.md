@@ -29,7 +29,7 @@ https://github.com/IntuitiveWebSolutions/EngineeringMidLevel
   - JS CRUD w/ tokens, again? (and OAuth)
 
 - The Spec says: Flask, SQLAlchemy, Knockout
--
+
 - SQLAlchemy
   - Experience
     - https://github.com/search?q=sqlalchemy+user%3Awesturner&type=Code&utf8=%E2%9C%93
@@ -66,8 +66,7 @@ https://github.com/IntuitiveWebSolutions/EngineeringMidLevel
     - https://github.com/dnbard/awesome-knockout
   - Flask Admin:
     - Any of these would be useful
-  -
-  -
+
 
 - Requirements Modeling
   - Wrdrddocs: TODO
