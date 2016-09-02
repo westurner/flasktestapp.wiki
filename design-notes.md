@@ -181,9 +181,9 @@ https://github.com/IntuitiveWebSolutions/EngineeringMidLevel
               - generate/reflect/export form schema
                 - Python(SQLAlchemy) -> JSON -> JS Widgets
                 - JSON Schema, Swagger
-                  - [ ] Can I generate JSON Schema from
+                  - \\[ ] Can I generate JSON Schema from
                     Flask-SQLAlchemy/REST API specs?
-                  - [ ] Can I generate forms from/for JSON Schema?
+                  - \\[ ] Can I generate forms from/for JSON Schema?
                     - Can I specify a RESTful API URL to populate a
                       chosen selectbox/autocomplete (w/
                       JSONSchema/Swagger)?
