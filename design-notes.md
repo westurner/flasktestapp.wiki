@@ -104,6 +104,7 @@ https://github.com/IntuitiveWebSolutions/EngineeringMidLevel
         - Login/Registration/Users,Groups/Permissions
           - Flask
             - https://pythonhosted.org/Flask-Security/
+              - https://pythonhosted.org/Flask-Security/quickstart.html#sqlalchemy-application
               - https://pythonhosted.org/Flask-Principal/
               - https://flask-login.readthedocs.io/en/latest/
               - https://pythonhosted.org/Flask-Social/ (Oauth)
